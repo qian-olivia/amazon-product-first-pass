@@ -1,4 +1,4 @@
 interface:
   display_name: "亚马逊产品表第一轮初筛"
-  short_description: "仅用产品导出表完成排除式初筛并生成进入第二轮的候选清单"
-  default_prompt: "使用 $amazon-product-first-pass 对这份亚马逊产品表做第一轮初筛，并输出进入第二轮验证的候选。"
+  short_description: "按原始细分类目划分可直接进入第二轮下载的产品方向"
+  default_prompt: "使用 $amazon-product-first-pass 对这份亚马逊产品表做第一轮初筛，按原始细分类目和精确市场方向分组，并输出进入第二轮验证的候选。"
